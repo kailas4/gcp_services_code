@@ -1,0 +1,3 @@
+google-api-python-client==2.204.0
+google-cloud-storage==3.18.0
+pytest==9.2.0
